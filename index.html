@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Srashtika Barode — AI/ML, Computer Vision &amp; Embedded Systems</title>
+  <meta name="description" content="Personal portfolio of Srashtika Barode, an Electronics & Instrumentation Engineering student with a Diploma in Information Technology, focusing on AI/ML, Computer Vision, and Embedded Systems." />
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter, and JetBrains Mono (with system fallbacks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Apply saved theme before paint to prevent flashing -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("portfolio-theme");
+        if (saved === "dark" || saved === "light") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Accessible Skip Link -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ========================
+       HEADER & NAVIGATION
+  ========================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Back to Home">
+        <span class="brand-mark" aria-hidden="true">SB</span>
+        <span class="brand-text">Srashtika Barode</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certifications" class="nav-link">Certificates</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Light / Dark Theme Toggle -->
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="themeToggle"
+          aria-label="Switch to dark mode"
+          title="Toggle light/dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Let's Talk</a>
+
+        <!-- Mobile Menu Button -->
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span class="hamburger" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Backdrop -->
+  <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+
+  <main id="main">
+    <!-- ========================
+         1. HOME / HERO SECTION
+    ========================= -->
+    <section class="hero section" id="home" aria-label="Introduction">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+        <div class="hero-grid"></div>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <div class="status-badge reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.Tech. E&amp;I Student · SGSITS, Indore</span>
+          </div>
+
+          <h1 class="hero-title reveal">
+            Hi, I'm <span class="text-gradient">Srashtika Barode</span>
+          </h1>
+          <p class="hero-role reveal">
+            <span class="role-prefix">//</span>
+            <span id="typedRole" data-roles="Electronics &amp; Instrumentation Student|AI/ML &amp; Computer Vision|Embedded Systems Enthusiast|Team TIFAN – SGSITS Member">Electronics &amp; Instrumentation Student</span>
+            <span class="typing-cursor" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero-description reveal">
+            Electronics &amp; Instrumentation Engineering student with a Diploma in Information Technology,
+            exploring machine learning, computer vision, and embedded systems to bring software and
+            electronics together for practical automation challenges.
+          </p>
+
+          <div class="hero-buttons reveal">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+            <a
+              href="assets/resume.pdf"
+              download="Srashtika_Barode_Resume.pdf"
+              class="btn btn-ghost"
+              id="resumeBtn"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-socials reveal" aria-label="Social and profile links">
+            <a href="https://github.com/Srashtikaa" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub profile">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/srashtika-barode-9a7051252" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn profile">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect width="4" height="12" x="2" y="9"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://industrial-ai-app-ygqwotz3rdtpcwwj3dobeb.streamlit.app/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Industrial AI Live Dashboard">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 3v18h18"></path>
+                <path d="m19 9-5 5-4-4-3 3"></path>
+              </svg>
+              <span>Live Dashboard</span>
+            </a>
+            <a href="mailto:srashtikabarode11072006@gmail.com" class="social-link" aria-label="Email Srashtika Barode">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Profile Card -->
+        <div class="hero-visual reveal">
+          <div class="profile-card">
+            <div class="profile-frame">
+              <!-- EDIT: To add a real portrait, replace the div.avatar-placeholder below with:
+                   <img src="assets/profile.jpg" alt="Portrait of Srashtika Barode" class="profile-photo" /> -->
+              <div class="avatar-placeholder" role="img" aria-label="Srashtika Barode monogram">
+                <div class="avatar-ring" aria-hidden="true"></div>
+                <div class="avatar-initials" aria-hidden="true">SB</div>
+                <span class="avatar-hint">AI/ML · Vision · Embedded</span>
+              </div>
+            </div>
+
+            <div class="profile-meta">
+              <div>
+                <p class="profile-name">Srashtika Barode</p>
+                <p class="profile-location">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <span>Indore, Madhya Pradesh, India</span>
+                </p>
+              </div>
+              <span class="profile-tag">2025–2028</span>
+            </div>
+          </div>
+
+          <div class="floating-card floating-card-top" aria-hidden="true">
+            <span class="fc-icon">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </span>
+            <div>
+              <strong>YOLOv8 &amp; OpenCV</strong>
+              <span>Computer Vision</span>
+            </div>
+          </div>
+
+          <div class="floating-card floating-card-bottom" aria-hidden="true">
+            <span class="fc-icon fc-icon-teal">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                <rect x="9" y="9" width="6" height="6"></rect>
+                <path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"></path>
+              </svg>
+            </span>
+            <div>
+              <strong>ESP32 &amp; Sensors</strong>
+              <span>Embedded Systems</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span class="scroll-mouse" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ========================
+         2. ABOUT ME SECTION
+    ========================= -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / About Me</span>
+          <h2 class="section-title">Bridging software &amp; electronics</h2>
+          <p class="section-subtitle">Academic background and hands-on focus across intelligent systems and hardware integration.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p class="about-lead">
+              I'm <strong>Srashtika Barode</strong>, an <strong>Electronics &amp; Instrumentation Engineering</strong> student at
+              <strong>Shri G. S. Institute of Technology and Science (SGSITS), Indore</strong>, holding a
+              <strong>Diploma in Information Technology</strong> from S.V. Polytechnic College, Bhopal.
+            </p>
+            <p>
+              My project exposure spans machine learning, computer vision, embedded systems, and industrial applications.
+              Currently, I contribute to an AI-based precision weeding prototype with <strong>SAEINDIA TIFAN, Team TIFAN – SGSITS</strong>,
+              focusing on YOLOv8 exploration, image-dataset preparation, and ESP32/camera integration.
+            </p>
+            <p>
+              I am interested in applying software and electronics together to solve practical automation challenges—from
+              predictive maintenance dashboards to computer-vision access control and energy-harvesting prototypes.
+            </p>
+
+            <div class="about-actions">
+              <a href="#experience" class="btn btn-secondary">View Experience</a>
+              <a href="#projects" class="link-arrow">
+                Explore projects
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="about-highlights reveal">
+            <article class="info-card">
+              <div class="info-card-icon">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <span class="info-label">Location</span>
+              <h3 class="info-value">Indore, M.P., India</h3>
+            </article>
+
+            <article class="info-card">
+              <div class="info-card-icon info-card-icon-teal">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <span class="info-label">Current Degree</span>
+              <h3 class="info-value">B.Tech. E&amp;I · SGSITS</h3>
+            </article>
+
+            <article class="info-card">
+              <div class="info-card-icon">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="18" height="14" x="3" y="4" rx="2"></rect>
+                  <path d="M8 20h8"></path>
+                  <path d="M12 18v2"></path>
+                </svg>
+              </div>
+              <span class="info-label">Prior Qualification</span>
+              <h3 class="info-value">Diploma in IT (2025)</h3>
+            </article>
+
+            <article class="info-card">
+              <div class="info-card-icon info-card-icon-teal">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+                </svg>
+              </div>
+              <span class="info-label">Focus Areas</span>
+              <h3 class="info-value">AI/ML &amp; Embedded</h3>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         3. TECHNICAL EXPERIENCE
+    ========================= -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Technical Experience</span>
+          <h2 class="section-title">Hands-on engineering experience</h2>
+          <p class="section-subtitle">Applying machine learning, computer vision, and embedded electronics in team-based engineering development.</p>
+        </div>
+
+        <article class="experience-card reveal">
+          <div class="experience-head">
+            <div>
+              <div class="experience-badges">
+                <span class="timeline-badge">Team Role</span>
+                <span class="timeline-badge timeline-badge-muted">Prototype Under Development</span>
+              </div>
+              <h3 class="experience-role">Machine Learning &amp; Electronics Team Member</h3>
+              <p class="experience-org">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 21h18"></path>
+                  <path d="M5 21V7l8-4v18"></path>
+                  <path d="M19 21V11l-6-4"></path>
+                </svg>
+                <span>SAEINDIA TIFAN, Team TIFAN – SGSITS</span>
+              </p>
+            </div>
+            <span class="experience-project-tag">AI-Based Precision Weeding System</span>
+          </div>
+
+          <p class="experience-summary">
+            Contributing to an AI-based precision weeding system for smart agriculture that integrates machine learning,
+            computer vision, and embedded electronics.
+          </p>
+
+          <ul class="experience-list">
+            <li>Explore YOLOv8-based crop and weed detection, image-dataset preparation, and object-detection experiments for camera-guided selective weeding.</li>
+            <li>Work with ESP32 and camera modules while exploring motor-control electronics and communication between the detection and actuation stages.</li>
+            <li>Collaborate across mechanical and electronics workstreams on inter-row and intra-row weeding concepts, including a camera-guided slider-crank mechanism.</li>
+          </ul>
+
+          <div class="tag-list">
+            <span class="tag">YOLOv8</span>
+            <span class="tag">Computer Vision</span>
+            <span class="tag">ESP32</span>
+            <span class="tag">Camera Modules</span>
+            <span class="tag">Motor Control</span>
+            <span class="tag">Smart Agriculture</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========================
+         4. EDUCATION SECTION
+    ========================= -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / Education</span>
+          <h2 class="section-title">Academic background</h2>
+          <p class="section-subtitle">My formal education across electronics, instrumentation, and information technology.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-date">2025 – 2028</span>
+                <span class="timeline-badge">CGPA: 7.26</span>
+              </div>
+              <h3 class="timeline-title">B.Tech., Electronics &amp; Instrumentation Engineering</h3>
+              <p class="timeline-institution">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+                <span>Shri G. S. Institute of Technology and Science (SGSITS), Indore</span>
+              </p>
+              <p class="timeline-desc">
+                Pursuing undergraduate studies focusing on electronics, instrumentation, embedded systems,
+                digital electronics, sensors &amp; transducers, and engineering automation.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-date">2025</span>
+                <span class="timeline-badge">CGPA: 7.52</span>
+              </div>
+              <h3 class="timeline-title">Diploma, Information Technology</h3>
+              <p class="timeline-institution">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 21h18"></path>
+                  <path d="M5 21V7l8-4v18"></path>
+                  <path d="M19 21V11l-6-4"></path>
+                </svg>
+                <span>S.V. Polytechnic College, Bhopal</span>
+              </p>
+              <p class="timeline-desc">
+                Built a strong foundation in programming, web development, databases, and software fundamentals
+                that now complements my engineering work in AI/ML and embedded systems.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-date">2022</span>
+                <span class="timeline-badge timeline-badge-muted">71.6%</span>
+              </div>
+              <h3 class="timeline-title">Class X, CBSE</h3>
+              <p class="timeline-institution">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="8" r="6"></circle>
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                </svg>
+                <span>Central Board of Secondary Education (CBSE)</span>
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         5. TECHNICAL SKILLS SECTION
+    ========================= -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Technical Skills</span>
+          <h2 class="section-title">Languages, tools &amp; engineering stack</h2>
+          <p class="section-subtitle">Skills drawn directly from my academic coursework, certifications, and hands-on projects.</p>
+        </div>
+
+        <div class="filter-tabs reveal" role="tablist" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-skill-filter="all">All Skills</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="ai-ml">AI / ML &amp; Vision</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="programming-web">Programming &amp; Web</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="hardware-cad">Electronics &amp; CAD</button>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal" data-skill-category="programming-web">
+            <div class="skill-card-header">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3>Programming</h3>
+                <p>Core languages</p>
+              </div>
+            </div>
+            <ul class="skill-chips">
+              <li>Python</li>
+              <li>C</li>
+              <li>Java</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="ai-ml">
+            <div class="skill-card-header">
+              <div class="skill-icon skill-icon-teal">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+              </div>
+              <div>
+                <h3>AI / ML &amp; Computer Vision</h3>
+                <p>Detection, modeling &amp; data libraries</p>
+              </div>
+            </div>
+            <ul class="skill-chips">
+              <li>Machine Learning</li>
+              <li>YOLOv8</li>
+              <li>OpenCV</li>
+              <li>Pandas</li>
+              <li>NumPy</li>
+              <li>Scikit-learn</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="hardware-cad">
+            <div class="skill-card-header">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Electronics &amp; Embedded Systems</h3>
+                <p>Hardware, digital design &amp; control</p>
+              </div>
+            </div>
+            <ul class="skill-chips">
+              <li>ESP32</li>
+              <li>Sensors &amp; Transducers</li>
+              <li>Embedded Systems</li>
+              <li>Digital Electronics</li>
+              <li>Verilog</li>
+              <li>Motor Control</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="programming-web">
+            <div class="skill-card-header">
+              <div class="skill-icon skill-icon-teal">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="18" height="14" x="3" y="4" rx="2"></rect>
+                  <path d="M8 20h8"></path>
+                  <path d="M12 18v2"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Development &amp; Tools</h3>
+                <p>Web, dashboards, version control &amp; OS</p>
+              </div>
+            </div>
+            <ul class="skill-chips">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Streamlit</li>
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>MySQL Workbench</li>
+              <li>Linux</li>
+              <li>Windows</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-card-wide reveal" data-skill-category="hardware-cad">
+            <div class="skill-card-header">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                  <polyline points="3.29 7 12 12 20.71 7"></polyline>
+                  <line x1="12" y1="22" x2="12" y2="12"></line>
+                </svg>
+              </div>
+              <div>
+                <h3>CAD &amp; Design</h3>
+                <p>3D modeling &amp; visual presentation</p>
+              </div>
+            </div>
+            <ul class="skill-chips">
+              <li>SolidWorks</li>
+              <li>Canva</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         6. PROJECTS SECTION
+    ========================= -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / Selected Projects</span>
+          <h2 class="section-title">Featured work</h2>
+          <p class="section-subtitle">Projects spanning predictive maintenance dashboards, voice automation, computer vision, and energy harvesting.</p>
+        </div>
+
+        <div class="filter-tabs reveal" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-project-filter="all">All Projects</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-project-filter="ai-ml">AI / ML &amp; Vision</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-project-filter="python">Python &amp; Web</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-project-filter="electronics">Electronics</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Industrial AI Dashboard -->
+          <article class="project-card reveal" data-category="ai-ml python" data-project-id="project-1">
+            <div class="project-thumb thumb-indigo">
+              <span class="project-type">AI / ML · Web</span>
+              <div class="thumb-mockup" aria-hidden="true">
+                <div class="mock-dots"><span></span><span></span><span></span></div>
+                <div class="mock-chart">
+                  <span style="height: 40%"></span>
+                  <span style="height: 66%"></span>
+                  <span style="height: 52%"></span>
+                  <span style="height: 92%"></span>
+                  <span style="height: 76%"></span>
+                  <span style="height: 62%"></span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-head">
+                <h3 class="project-title">Industrial AI Dashboard – Predictive Maintenance</h3>
+              </div>
+              <p class="project-summary">
+                Built a Python and Streamlit dashboard concept for industrial sensor monitoring and equipment-health
+                visualization, featuring machine-learning-based failure-risk prediction.
+              </p>
+              <div class="tag-list">
+                <span class="tag">Python</span>
+                <span class="tag">Streamlit</span>
+                <span class="tag">Machine Learning</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-secondary btn-sm view-project-btn" data-project-id="project-1">
+                  Details
+                </button>
+                <div class="project-links">
+                  <a href="https://github.com/Srashtikaa/industrial-ai-app" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm" aria-label="GitHub repository for Industrial AI Dashboard">
+                    <span>GitHub</span>
+                  </a>
+                  <a href="https://industrial-ai-app-ygqwotz3rdtpcwwj3dobeb.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" aria-label="Live demo for Industrial AI Dashboard">
+                    <span>Live Demo</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Face Recognition Door Lock System -->
+          <article class="project-card reveal" data-category="ai-ml electronics" data-project-id="project-2">
+            <div class="project-thumb thumb-teal">
+              <span class="project-type">Computer Vision</span>
+              <div class="thumb-mockup" aria-hidden="true">
+                <div class="mock-dots"><span></span><span></span><span></span></div>
+                <div class="mock-scan">
+                  <div class="scan-frame">
+                    <span class="scan-line"></span>
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="9" r="3.5"></circle>
+                      <path d="M6.5 19c1.2-3 3.2-4.5 5.5-4.5s4.3 1.5 5.5 4.5"></path>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-head">
+                <h3 class="project-title">Face Recognition Door Lock System</h3>
+              </div>
+              <p class="project-summary">
+                Created an OpenCV-based face-recognition and authentication prototype designed for an electronic
+                access-control concept.
+              </p>
+              <div class="tag-list">
+                <span class="tag">OpenCV</span>
+                <span class="tag">Computer Vision</span>
+                <span class="tag">Access Control</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-secondary btn-sm view-project-btn" data-project-id="project-2">
+                  Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Personal Voice Assistant -->
+          <article class="project-card reveal" data-category="python" data-project-id="project-3">
+            <div class="project-thumb thumb-violet">
+              <span class="project-type">Python</span>
+              <div class="thumb-mockup" aria-hidden="true">
+                <div class="mock-dots"><span></span><span></span><span></span></div>
+                <div class="mock-wave">
+                  <span style="height: 28%"></span>
+                  <span style="height: 60%"></span>
+                  <span style="height: 92%"></span>
+                  <span style="height: 48%"></span>
+                  <span style="height: 82%"></span>
+                  <span style="height: 56%"></span>
+                  <span style="height: 30%"></span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-head">
+                <h3 class="project-title">Personal Voice Assistant</h3>
+              </div>
+              <p class="project-summary">
+                Developed a Python-based voice-command assistant designed to automate basic everyday tasks through
+                voice interaction.
+              </p>
+              <div class="tag-list">
+                <span class="tag">Python</span>
+                <span class="tag">Voice Interaction</span>
+                <span class="tag">Automation</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-secondary btn-sm view-project-btn" data-project-id="project-3">
+                  Details
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Footstep Electricity Generator -->
+          <article class="project-card reveal" data-category="electronics" data-project-id="project-4">
+            <div class="project-thumb thumb-slate">
+              <span class="project-type">Electronics</span>
+              <div class="thumb-mockup" aria-hidden="true">
+                <div class="mock-dots"><span></span><span></span><span></span></div>
+                <div class="mock-energy">
+                  <svg viewBox="0 0 180 54" width="100%" height="54" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 30 H44 L56 10 L70 46 L84 18 L96 38 L108 30 H176" opacity="0.88"></path>
+                  </svg>
+                  <span class="energy-badge">PIEZO → V</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-head">
+                <h3 class="project-title">Footstep Electricity Generator</h3>
+              </div>
+              <p class="project-summary">
+                Developed a piezoelectric energy-harvesting demonstration that converts mechanical pressure from
+                footsteps into electrical energy.
+              </p>
+              <div class="tag-list">
+                <span class="tag">Piezoelectric</span>
+                <span class="tag">Energy Harvesting</span>
+                <span class="tag">Electronics</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn btn-secondary btn-sm view-project-btn" data-project-id="project-4">
+                  Details
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-footer reveal">
+          <a href="https://github.com/Srashtikaa" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <span>View GitHub Profile</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 3h6v6"></path>
+              <path d="M10 14 21 3"></path>
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         7. CERTIFICATIONS & ACHIEVEMENTS
+    ========================= -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">06 / Certifications &amp; Achievements</span>
+          <h2 class="section-title">Credentials &amp; highlights</h2>
+          <p class="section-subtitle">Formal certifications, additional technical learning, and notable accomplishments.</p>
+        </div>
+
+        <div class="cred-grid">
+          <!-- Certifications & Additional Learning Column -->
+          <div class="cred-column reveal">
+            <h3 class="cred-heading">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+              <span>Certifications &amp; Additional Learning</span>
+            </h3>
+
+            <article class="featured-cert-card">
+              <div class="featured-cert-top">
+                <span class="timeline-badge">Score: 75%</span>
+                <span class="timeline-date">July–October (2026)</span>
+              </div>
+              <h4>NPTEL – Fundamentals of Artificial Intelligence</h4>
+              <p>Completed with a score of 75%, strengthening core foundations in AI concepts and problem-solving.</p>
+            </article>
+
+            <div class="additional-learning">
+              <span class="learning-label">Additional Credentials &amp; Learning</span>
+              <ul class="learning-list">
+                <li>Advanced Python (NCEC)</li>
+                <li>IBM Data Science</li>
+                <li>Cybersecurity (IIT Jodhpur)</li>
+                <li>Artificial Intelligence &amp; Machine Learning</li>
+                <li>Sensors &amp; Transducers</li>
+                <li>Digital Circuit Design using HDL</li>
+                <li>Digital Electronics</li>
+                <li>CodSoft Web Development Internship Certificate</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Achievements Column -->
+          <div class="cred-column reveal">
+            <h3 class="cred-heading">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                <path d="M4 22h16"></path>
+                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+              </svg>
+              <span>Achievements</span>
+            </h3>
+
+            <ul class="achievement-list">
+              <li class="achievement-item">
+                <span class="achievement-dot" aria-hidden="true"></span>
+                <span>Secured <strong>1st Prize</strong> in College Chess Competition.</span>
+              </li>
+              <li class="achievement-item">
+                <span class="achievement-dot" aria-hidden="true"></span>
+                <span>Contributing to <strong>SAEINDIA TIFAN's</strong> AI-based precision weeding system integrating machine learning, computer vision, and embedded electronics.</span>
+              </li>
+              <li class="achievement-item">
+                <span class="achievement-dot" aria-hidden="true"></span>
+                <span>Developed an <strong>Industrial AI Dashboard</strong> using Python and Streamlit for predictive maintenance and industrial data visualization.</span>
+              </li>
+              <li class="achievement-item">
+                <span class="achievement-dot" aria-hidden="true"></span>
+                <span>Achieved <strong>75%</strong> in NPTEL Fundamentals of Artificial Intelligence.</span>
+              </li>
+              <li class="achievement-item">
+                <span class="achievement-dot" aria-hidden="true"></span>
+                <span>Participated in technical seminars and workshops related to engineering and emerging technologies.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         8. CONTACT SECTION
+    ========================= -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">07 / Contact</span>
+          <h2 class="section-title">Get in touch</h2>
+          <p class="section-subtitle">Feel free to reach out regarding internships, projects, collaborations, or engineering opportunities.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="contact-intro">
+              I'm based in Indore, Madhya Pradesh, India and always glad to connect over AI/ML, computer vision,
+              embedded systems, or practical automation ideas.
+            </p>
+
+            <div class="contact-list">
+              <!-- Email -->
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:srashtikabarode11072006@gmail.com" class="contact-value">srashtikabarode11072006@gmail.com</a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="srashtikabarode11072006@gmail.com" data-copy-label="email" aria-label="Copy email address">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                    <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                  </svg>
+                  <span>Copy</span>
+                </button>
+              </div>
+
+              <!-- Phone -->
+              <div class="contact-item">
+                <div class="contact-icon contact-icon-teal">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+918815886419" class="contact-value">+91 8815886419</a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="+91 8815886419" data-copy-label="phone number" aria-label="Copy phone number">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                    <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                  </svg>
+                  <span>Copy</span>
+                </button>
+              </div>
+
+              <!-- LinkedIn -->
+              <a href="https://www.linkedin.com/in/srashtika-barode-9a7051252" target="_blank" rel="noopener noreferrer" class="contact-item contact-item-link">
+                <div class="contact-icon">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect width="4" height="12" x="2" y="9"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="contact-label">LinkedIn</span>
+                  <span class="contact-value">linkedin.com/in/srashtika-barode-9a7051252</span>
+                </div>
+                <svg class="contact-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+
+              <!-- GitHub -->
+              <a href="https://github.com/Srashtikaa" target="_blank" rel="noopener noreferrer" class="contact-item contact-item-link">
+                <div class="contact-icon contact-icon-teal">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                    <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                  </svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="contact-label">GitHub</span>
+                  <span class="contact-value">github.com/Srashtikaa</span>
+                </div>
+                <svg class="contact-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+
+              <!-- Download CV -->
+              <a href="assets/resume.pdf" download="Srashtika_Barode_Resume.pdf" class="contact-item contact-item-link">
+                <div class="contact-icon contact-icon-teal">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="7 10 12 15 17 10"></polyline>
+                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                  </svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="contact-label">Resume / CV</span>
+                  <span class="contact-value">Download CV (PDF)</span>
+                </div>
+                <svg class="contact-arrow" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+
+              <!-- Location -->
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Indore, Madhya Pradesh, India</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <h3 class="form-title">Send a message</h3>
+
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="e.g., Jane Doe" autocomplete="name" required />
+              <span class="field-error" id="nameError" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="senderEmail">Email Address</label>
+              <input type="email" id="senderEmail" name="email" placeholder="you@example.com" autocomplete="email" required />
+              <span class="field-error" id="emailError" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="senderSubject">Subject</label>
+              <input type="text" id="senderSubject" name="subject" placeholder="What is this about?" required />
+              <span class="field-error" id="subjectError" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+              <span class="field-error" id="messageError" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m22 2-7 20-4-9-9-4Z"></path>
+                <path d="M22 2 11 13"></path>
+              </svg>
+            </button>
+
+            <p class="form-note">
+              Demo form — validates input client-side. Connect it to Formspree, EmailJS, or your backend to receive emails.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================
+       FOOTER
+  ========================= -->
+  <footer class="site-footer">
+    <div class="container footer-layout">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-mark" aria-hidden="true">SB</span>
+          <span class="brand-text">Srashtika Barode</span>
+        </a>
+        <p class="footer-tagline">Electronics &amp; Instrumentation · AI/ML · Embedded Systems</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certificates</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-meta">
+        <div class="footer-socials" aria-label="Footer social links">
+          <a href="https://www.linkedin.com/in/srashtika-barode-9a7051252" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="LinkedIn profile" title="LinkedIn">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect width="4" height="12" x="2" y="9"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <a href="https://github.com/Srashtikaa" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="GitHub profile" title="GitHub">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+              <path d="M9 18c-4.51 2-5-2-7-2"></path>
+            </svg>
+          </a>
+          <a href="mailto:srashtikabarode11072006@gmail.com" class="icon-link" aria-label="Email Srashtika Barode" title="Email">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+          </a>
+        </div>
+        <p class="footer-copy">&copy; <span id="currentYear"></span> Srashtika Barode. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <!-- ========================
+       PROJECT DETAILS MODAL
+  ========================= -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <button type="button" class="icon-btn modal-close" id="modalClose" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+
+      <div class="modal-banner" id="modalBanner">
+        <span class="project-type" id="modalCategory">Category</span>
+        <span class="modal-year" id="modalYear"></span>
+      </div>
+
+      <div class="modal-content">
+        <h3 class="modal-title" id="modalTitle">Project Title</h3>
+        <p class="modal-description" id="modalDescription"></p>
+
+        <div class="modal-section">
+          <h4>Key Highlights</h4>
+          <ul class="modal-list" id="modalHighlights"></ul>
+        </div>
+
+        <div class="modal-section">
+          <h4>Technologies &amp; Focus</h4>
+          <div class="tag-list" id="modalTags"></div>
+        </div>
+
+        <div class="modal-actions" id="modalActions">
+          <a href="#" class="btn btn-primary btn-sm" id="modalGithub">
+            <span>View Source</span>
+          </a>
+          <a href="#" class="btn btn-secondary btn-sm" id="modalDemo">
+            <span>Live Demo</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- JavaScript -->
+  <script src="script.js" defer></script>
+</body>
+</html>
